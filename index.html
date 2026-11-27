@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agenda Psi · CRM de pacientes</title>
+ <link rel="stylesheet" href="estilo.css">
+ <script src="scripts.js" defer></script>
+</head>
+
+<body>
+<header>
+ <div class="top"><h1>Agenda Psicóloga Online<small>Gestión de pacientes y sesiones</small></h1>
+ <div><button class="btn sec" id="theme">🌓</button> <button class="btn main" id="new">＋ Nueva cita</button></div></div>
+ <div class="stats" id="stats"></div>
+</header>
+<div class="bar">
+ <button class="nav" id="prev">‹</button><button class="nav" id="today">Hoy</button><button class="nav" id="next">›</button>
+ <span class="label" id="range"></span>
+ <input id="search" type="search" placeholder="🔍 Buscar paciente…">
+</div>
+<div class="board" id="board"></div>
+<p class="hint">💡 Arrastra las tarjetas a otro día para reprogramar (o usa ‹ › en la tarjeta desde el celular). Al pulsar WhatsApp se abre el chat con el recordatorio listo y la cita pasa a «Notificado».</p>
+
+<dialog id="dlg">
+ <h2 id="dt">Nueva cita</h2>
+ <label>Nombre del paciente</label><input id="fn" placeholder="Ej: María Gómez">
+ <div class="row"><div><label>Fecha</label><input id="fd" type="date"></div><div><label>Hora</label><input id="fh" type="time" value="09:00"></div></div>
+ <label>WhatsApp (con o sin +57)</label><input id="fp" type="tel" placeholder="3001234567">
+ <label>Notas de la sesión (opcional)</label><textarea id="fnote" rows="2" placeholder="Motivo, tema pendiente…"></textarea>
+ <div class="foot"><button class="btn del" id="del">Eliminar</button><button class="btn" id="cancel">Cancelar</button><button class="btn ok" id="ok">Guardar</button></div>
+</dialog>
+</body></html>
